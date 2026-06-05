@@ -249,4 +249,6 @@ Scalable
 Fast
 Non-blocking
 Reliable delivery
+## Stage 6 - Priority Inbox System 
+
 <img width="1754" height="1130" alt="image" src="https://github.com/user-attachments/assets/b312d4db-7268-46ef-bec4-2c0bc0df7c79" />
