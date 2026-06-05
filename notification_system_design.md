@@ -133,7 +133,7 @@ WebSocket
 ### Database Design
 # Database Choice
 
-We use PostgreSQL (Relational Database) because:
+Uses PostgreSQL (Relational Database) because:
 
 Structured data
 Strong relationships
@@ -251,12 +251,13 @@ Non-blocking
 Reliable delivery
 ## Stage 6 - Priority Inbox System 
 ### Approach Used
-We implemented a real-time ranking system using:
+Implemented a real-time ranking system using:
  Min Heap (PriorityQueue in Java)  
  Custom priority score calculation  
  API-based notification fetching 
- ### Priority Formula
-
+### Priority Formula
 Priority = Weight(Type) + Recency(Timestamp)
+### Data Structure Used
+PriorityQueue
 
 <img width="1754" height="1130" alt="image" src="https://github.com/user-attachments/assets/b312d4db-7268-46ef-bec4-2c0bc0df7c79" />
